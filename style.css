@@ -1,0 +1,148 @@
+.calendargrid{
+    box-shadow: 5px 5px 5px 5px rgb(231, 230, 230);
+    width: 320px;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+}
+.calendarhead{
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px lightgray solid;
+}
+.months{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    align-self: center;
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    padding-inline-start: 0;
+}
+.dayslist{
+    justify-content: space-evenly;
+}
+li{
+    list-style: none;
+}
+button{
+    width: 40px;
+    height: 32px;
+    background-color: transparent;
+    border: none;
+}
+
+#datepickerfield{
+    height: 32px;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.datepicker{
+    display: flex;
+    flex-direction: column;
+    max-width: 320px;
+    width: 320px;
+    gap: 8px;
+}
+.datepickerinput{
+    display: flex;
+    margin-bottom: 8px;
+    gap:0px;
+    width: 100%;
+}
+.row{
+    border-bottom: 1px solid lightgray;
+    margin: 0;
+}
+
+.row>li{
+    border-left: 1px solid lightgray;
+    padding: 8px;
+    width: 100%;
+}
+.row>li:hover{
+    background-color: rgb(162, 201, 214);
+}
+
+body{
+    margin: 32px;
+}
+
+.diffmonth{
+    color: lightslategray;
+}
+.countstring{
+    display: flex;
+    flex-direction: row;
+}
+
+.textareacomponent{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+textarea{
+    max-width: 480px;
+    max-height: 480px;
+    height: 200px;
+}
+
+p{
+    margin: 0;
+}
+
+#errormessage{
+    display: none;
+    color: red;
+    font-weight: bold;
+}
+form{
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.inputFieldContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+input{
+    width: 100%;
+    height: 32px;
+    border-radius: 4px;
+}
+
+#submitForm{
+    width: 50%;
+}
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1440px;
+    column-gap: 24px;
+
+}
+#checklist{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(235, 232, 232);
+    border-radius: 8px;
+    max-width: 8rem;
+    padding: 1rem;
+    align-items: center;
+
+}
+
+#checklist>ul{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
