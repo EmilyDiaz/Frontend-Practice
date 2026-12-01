@@ -16,129 +16,147 @@
                 </label>
                 <input type="text" name="fullName" id="fullName">
             </div>
+        <div class="datepicker">
+            <label for="datepickerfield">Enter date of birth:</label>
+            <div class="datepickerinput">
+                <div class="fieldButton">
+                    <input type="text" name="datepickerfield" id="datepickerfield" placeholder="dd/mm/yyyy">
+                    <button type="button" id="calendarbttn"><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 448 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path
+                                d="M128 0C110.3 0 96 14.3 96 32l0 32-32 0C28.7 64 0 92.7 0 128l0 48 448 0 0-48c0-35.3-28.7-64-64-64l-32 0 0-32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 32-128 0 0-32c0-17.7-14.3-32-32-32zM0 224L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-192-448 0z" />
+                        </svg></button>
+                </div>
+                <div class="hidecalendar" id="calendarlist">
+                    <div class="calendarhead">
+                        <div class="months">
+                        <button ><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path
+                                d="M576 320C576 178.6 461.4 64 320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576C461.4 576 576 461.4 576 320zM335 199C344.4 189.6 359.6 189.6 368.9 199C378.2 208.4 378.3 223.6 368.9 232.9L281.9 319.9L368.9 406.9C378.3 416.3 378.3 431.5 368.9 440.8C359.5 450.1 344.3 450.2 335 440.8L231 337C221.6 327.6 221.6 312.4 231 303.1L335 199z" />
+                            </svg>
+                        </button>
+                    <h3>December 2026</h2>
+                        <button><svg xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                <path
+                                    d="M64 320C64 461.4 178.6 576 320 576C461.4 576 576 461.4 576 320C576 178.6 461.4 64 320 64C178.6 64 64 178.6 64 320zM305 441C295.6 450.4 280.4 450.4 271.1 441C261.8 431.6 261.7 416.4 271.1 407.1L358.1 320.1L271.1 233.1C261.7 223.7 261.7 208.5 271.1 199.2C280.5 189.9 295.7 189.8 305 199.2L409 303C418.4 312.4 418.4 327.6 409 336.9L305 441z" />
+                            </svg>
+                        </button>
+                        </div>
+                        <div class="days">
+                            <ul class="dayslist">
+                                <li>Su</li>
+                                <li>M</li>
+                                <li>Tu</li>
+                                <li>W</li>
+                                <li>Th</li>
+                                <li>F</li>
+                                <li>Sa</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="numbers">
+                        <ul class="row">
+                            <li class="diffmonth">29</li>
+                            <li class="diffmonth">30</li>
+                            <li>1</li>
+                            <li>2</li>
+                            <li>3</li>
+                            <li>4</li>
+                            <li>5</li>
+                        </ul>
+                        <ul class="row">
+                            <li>6</li>
+                            <li>7</li>
+                            <li>8</li>
+                            <li>9</li>
+                            <li>10</li>
+                            <li>11</li>
+                            <li>12</li>
+                        </ul>
+                        <ul class="row">
+                            <li>13</li>
+                            <li>14</li>
+                            <li>15</li>
+                            <li>16</li>
+                            <li>17</li>
+                            <li>18</li>
+                            <li>19</li>
+                        </ul>
+                        <ul class="row">
+                            <li>20</li>
+                            <li>21</li>
+                            <li>22</li>
+                            <li>23</li>
+                            <li>24</li>
+                            <li>25</li>
+                            <li>26</li>
+                        </ul>
+                        <ul class="row">
+                            <li>27</li>
+                            <li>28</li>
+                            <li>29</li>
+                            <li>30</li>
+                            <li>31</li>
+                            <li class="diffmonth">1</li>
+                            <li class="diffmonth">2</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+             
+        </div>
+   
             <div class="inputFieldContainer">
                 <label for="email">Email</label>
                 <input type="text" name="email" id="email">
             </div>
             <div class="inputFieldContainer">
                 <label for="enterpass">Enter Password</label>
-                <input type="password" name="enterpass" id="enterpass">
+                <div class="inputFieldIconContainer">
+                    <input type="password" name="enterpass" id="enterpass">
+                    <button type="button" class="visibleIcon" id="viewEnterPass"><img id="enterEyeIcon"
+                            src="eye-solid.svg"></button>
+                </div>
             </div>
             <div class="inputFieldContainer">
                 <label for="confirmpass">Confirm Password</label>
-                <input type="password" name="confirmpass" id="confirmpass">
+                <div class="inputFieldIconContainer">
+                    <input type="password" name="confirmpass" id="confirmpass">
+                    <button type="button" class="visibleIcon" id="viewConfirmPass"><img id="confirmEyeIcon"
+                            src="eye-solid.svg"></button>
+                </div>
             </div>
+            <div class="textareacomponent">
+                <label for="textareawithcharacount">Text area with character count:</label>
+                <p id="errormessage">You have reached the character limit!</p>
+                <textarea name="textareawithcharacount" id="textareawithcharacount"></textarea>
+                <div class="countstring">
+                    <p id="count">0</p>
+                    <p>/250</p>
+                </div>
+            </div>
+
+
             <input type="submit" name="submitForm" id="submitForm" value="Update Profile">
         </form>
         <section id="formDetails">
+            <div id="circle">
+                <h3>65%</h3>
+            </div>
             <h2>Profile Completeness</h2>
             <div id="checklist">
                 <ul>
-                    <li>Create Account</li>
-                    <li>Create Account</li>
-                    <li>Create Account</li>
-                    <li>Create Account</li>
-                    <li>Create Account</li>
+                    <li>Full Name</li>
+                    <li>Date Of Birth</li>
+                    <li>Email</li>
+                    <li>Password</li>
                 </ul>
             </div>
         </section>
     </main>
-    <div class="textareacomponent">
-        <label for="textareawithcharacount">Text area with character count:</label>
-        <p id="errormessage">You have reached the character limit!</p>
-        <textarea name="textareawithcharacount" id="textareawithcharacount"></textarea>
-        <div class="countstring"><p id="count">0</p><p>/250</p></div>
-    </div>
-   
-    <div class="datepicker">
-        <label for="datepickerfield">Select a date:</label>
-        <div class="datepickerinput">
-            <input type="text" name="datepickerfield" id="datepickerfield" placeholder="dd/mm/yyyy">
-            <button><svg xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 448 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
-                <path
-                    d="M128 0C110.3 0 96 14.3 96 32l0 32-32 0C28.7 64 0 92.7 0 128l0 48 448 0 0-48c0-35.3-28.7-64-64-64l-32 0 0-32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 32-128 0 0-32c0-17.7-14.3-32-32-32zM0 224L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-192-448 0z" />
-            </svg></button>
-        </div>
-    </div>
-    <div class="calendargrid">
-        <div class="calendarhead">
-            <div class="months">
-                <button><svg xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
-                <path
-                    d="M576 320C576 178.6 461.4 64 320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576C461.4 576 576 461.4 576 320zM335 199C344.4 189.6 359.6 189.6 368.9 199C378.2 208.4 378.3 223.6 368.9 232.9L281.9 319.9L368.9 406.9C378.3 416.3 378.3 431.5 368.9 440.8C359.5 450.1 344.3 450.2 335 440.8L231 337C221.6 327.6 221.6 312.4 231 303.1L335 199z" />
-                </svg></button>
-                <h3>December 2026</h2>
-                <button><svg xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
-                    <path
-                        d="M64 320C64 461.4 178.6 576 320 576C461.4 576 576 461.4 576 320C576 178.6 461.4 64 320 64C178.6 64 64 178.6 64 320zM305 441C295.6 450.4 280.4 450.4 271.1 441C261.8 431.6 261.7 416.4 271.1 407.1L358.1 320.1L271.1 233.1C261.7 223.7 261.7 208.5 271.1 199.2C280.5 189.9 295.7 189.8 305 199.2L409 303C418.4 312.4 418.4 327.6 409 336.9L305 441z" />
-                </svg></button>
-            </div>
-            <div class="days">
-                <ul class="dayslist">
-                    <li>Su</li>
-                    <li>M</li>
-                    <li>Tu</li>
-                    <li>W</li>
-                    <li>Th</li>
-                    <li>F</li>
-                    <li>Sa</li>
-                </ul>
-            </div>
-        </div>
-        <div class="numbers">
-                <ul class="row">
-                    <li class="diffmonth">29</li>
-                    <li class="diffmonth">30</li>
-                    <li>1</li>
-                    <li>2</li>
-                    <li>3</li>
-                    <li>4</li>
-                    <li>5</li>
-                </ul>
-                <ul class="row">
-                    <li>6</li>
-                    <li>7</li>
-                    <li>8</li>
-                    <li>9</li>
-                    <li>10</li>
-                    <li>11</li>
-                    <li>12</li>
-                </ul>
-                    <ul class="row">
-                    <li>13</li>
-                    <li>14</li>
-                    <li>15</li>
-                    <li>16</li>
-                    <li>17</li>
-                    <li>18</li>
-                    <li>19</li>
-                </ul>
-                </ul>
-                    <ul class="row">
-                    <li>20</li>
-                    <li>21</li>
-                    <li>22</li>
-                    <li>23</li>
-                    <li>24</li>
-                    <li>25</li>
-                    <li>26</li>
-                </ul>
-                 </ul>
-                    <ul class="row">
-                    <li>27</li>
-                    <li>28</li>
-                    <li>29</li>
-                    <li>30</li>
-                    <li>31</li>
-                    <li class="diffmonth">1</li>
-                    <li class="diffmonth">2</li>
-                </ul>
-        </div>
-        
-    </div>
+
     <script src="index.js"></script>
 </body>
 

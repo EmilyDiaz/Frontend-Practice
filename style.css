@@ -1,11 +1,23 @@
-.calendargrid{
-    box-shadow: 5px 5px 5px 5px rgb(231, 230, 230);
+.hidecalendar{
+   display: none;
+}
+
+.showcalendar{
+ box-shadow: 5px 5px 5px 5px rgb(231, 230, 230);
     width: 320px;
     max-width: 320px;
     display: flex;
     flex-direction: column;
     position: absolute;
+    top: 40px;
+    z-index: 1;
+    background-color: white;
 }
+
+#calendarbttn:hover{
+    cursor: pointer;
+}
+
 .calendarhead{
     display: flex;
     flex-direction: column;
@@ -49,8 +61,15 @@ button{
     max-width: 320px;
     width: 320px;
     gap: 8px;
+    
 }
 .datepickerinput{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    position: relative;
+}
+.fieldbutton{
     display: flex;
     margin-bottom: 8px;
     gap:0px;
@@ -68,6 +87,7 @@ button{
 }
 .row>li:hover{
     background-color: rgb(162, 201, 214);
+    cursor: pointer;
 }
 
 body{
@@ -122,12 +142,27 @@ input{
 
 #submitForm{
     width: 50%;
+    background-color:black;
+    color: whitesmoke;
+    font-weight: bold;
+
 }
+#submitForm:hover{
+    background-color: lightslategray;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    
+}
+
 main{
     display: grid;
     grid-template-columns: 1fr 1fr;
     max-width: 1440px;
     column-gap: 24px;
+    border: 5px solid black;
+    border-radius: 8px;
+    box-shadow: 5px 5px 5px 5px gray;
+    padding: 32px;
 
 }
 #checklist{
@@ -145,4 +180,45 @@ main{
     display: flex;
     flex-direction: column;
     gap: 8px;
+}
+#circle{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inputFieldIconContainer{
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    position: relative;
+}
+
+.visibleIcon{
+    position: absolute;
+    right: 10px;
+}
+
+.visibleIcon:hover{
+   cursor: pointer;
+}
+
+#enterEyeIcon{
+    width: 32px;
+    height: 32px;
+    background-image: url("eye-solid.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#confirmEyeIcon{
+    width: 32px;
+    height: 32px;
+    background-image: url("eye-solid.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
 }
